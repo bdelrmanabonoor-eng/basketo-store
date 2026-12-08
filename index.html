@@ -1245,15 +1245,6 @@
             <option value="دفع إنستاباي">دفع إنستاباي</option>
             <option value="محفظة كاش">محفظة كاش</option>
           </select>
-        </div>
-        <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center;">تأكيد الطلب داخل السيستم</button>
-      </form>
-    </div>
-  </div>
-
-  <!-- Order Confirmation Modal -->
-  <div class="modal-backdrop" id="confirmOrderModal">
-    <div class="modal" style="max-width:460px;">
       <div class="modal-header">
         <h3>تنبيه وتأكيد تسجيل الأوردر</h3>
         <button type="button" class="btn btn-outline" onclick="closeModal('confirmOrderModal')">✕</button>
@@ -1998,8 +1989,7 @@
       }
 
       pendingOrderDraft.items.forEach(item => {
-        const prod = stat-
-        e.products.find(p => p.id === item.id);
+        const prod = state.products.find(p => p.id === item.id);
         prod.stock -= item.qty;
       });
 
